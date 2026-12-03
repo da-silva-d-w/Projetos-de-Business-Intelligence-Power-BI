@@ -56,4 +56,16 @@ Relatório para análise da estrutura patrimonial de uma empresa, com organizaç
 
 ![Completed](https://img.shields.io/badge/Status-Completed-brightgreen)
 
+### 10 - Perfil Demográfico e Clínico de Pacientes
+
 Dashboard interativo para análise comparativa do mercado de ações, com acompanhamento do volume negociado e da evolução dos preços de diferentes empresas. Inclui matriz de indicadores por período, análise da variação percentual mensal dos preços de fechamento e geração de insights dinâmicos por meio da Narrativa Inteligente.
+
+![Completed](https://img.shields.io/badge/Status-Completed-brightgreen)
+
+Dashboard interativo para análise estatística, demográfica e clínica de pacientes, com filtros por idade, altura e peso. Apresenta medidas de tendência central e dispersão, além da distribuição dos pacientes por tipo sanguíneo e estado civil.
+
+### 11 - Segmentação de Clientes para Área de Marketing com Machine Learning
+
+![Completed](https://img.shields.io/badge/Status-Completed-brightgreen)
+
+Dashboard desenvolvido no Power BI para análise de três segmentos de clientes identificados previamente por meio do algoritmo K-Means em Python. O relatório compara o tamanho dos grupos e seus perfis de idade, renda anual e pontuação de gastos, apresentando os resultados da clusterização para apoiar a análise de clientes e o planejamento de estratégias de marketing.
