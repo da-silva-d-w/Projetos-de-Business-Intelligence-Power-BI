@@ -56,9 +56,9 @@ Relatório para análise da estrutura patrimonial de uma empresa, com organizaç
 
 ![Completed](https://img.shields.io/badge/Status-Completed-brightgreen)
 
-### 10 - Perfil Demográfico e Clínico de Pacientes
-
 Dashboard interativo para análise comparativa do mercado de ações, com acompanhamento do volume negociado e da evolução dos preços de diferentes empresas. Inclui matriz de indicadores por período, análise da variação percentual mensal dos preços de fechamento e geração de insights dinâmicos por meio da Narrativa Inteligente.
+
+### 10 - Perfil Demográfico e Clínico de Pacientes
 
 ![Completed](https://img.shields.io/badge/Status-Completed-brightgreen)
 
