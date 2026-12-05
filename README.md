@@ -64,8 +64,15 @@ Dashboard interativo para análise comparativa do mercado de ações, com acompa
 
 Dashboard interativo para análise estatística, demográfica e clínica de pacientes, com filtros por idade, altura e peso. Apresenta medidas de tendência central e dispersão, além da distribuição dos pacientes por tipo sanguíneo e estado civil.
 
-### 11 - Segmentação de Clientes para Área de Marketing com Machine Learning
+### 11 - Segmentação de Clientes para Área de Marketing com Machine Learning (Python)
 
 ![Completed](https://img.shields.io/badge/Status-Completed-brightgreen)
 
-Dashboard desenvolvido no Power BI para análise de três segmentos de clientes identificados previamente por meio do algoritmo K-Means em Python. O relatório compara o tamanho dos grupos e seus perfis de idade, renda anual e pontuação de gastos, apresentando os resultados da clusterização para apoiar a análise de clientes e o planejamento de estratégias de marketing.
+Dashboard desenvolvido no Power BI para análise de três segmentos de clientes identificados previamente por meio do algoritmo de Machine Learning K-Means, executado em Python. O relatório compara o tamanho dos grupos e seus perfis de idade, renda anual e pontuação de gastos, apresentando os resultados da clusterização para apoiar a análise de clientes e o planejamento de estratégias de marketing.
+
+### 12 - Detecção de Anomalias em Transações Financeiras com Machine Learning (R)
+
+![Completed](https://img.shields.io/badge/Status-Completed-brightgreen)
+
+Dashboard desenvolvido no Power BI para análise de transações financeiras classificadas pelo algoritmo de Machine Learning Isolation Forest, implementado em R. Apresenta a distribuição dos *Anomaly Scores*, a proporção de transações normais e potencialmente anômalas e a comparação das pontuações entre os grupos identificados.
+
